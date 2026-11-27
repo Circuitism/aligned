@@ -49,6 +49,7 @@ templates/         YAML templates used for new entries
 PRINCIPLES.md      alignment principles and evaluation rubric
 SCHEMA.md          entry schema and review rules
 CONTRIBUTING.md    contribution workflow and evidence requirements
+USE_CASES.md       candidate applications, protocols, and repository roadmap
 ```
 
 ## Add a project or organization
