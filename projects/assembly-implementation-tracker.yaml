@@ -1,0 +1,26 @@
+name: "Assembly Implementation Tracker"
+url: "https://github.com/Circuitism/assembly-implementation-tracker"
+type: "software"
+status: "seed"
+license: "CC0-1.0"
+maintainers: "Circuitism"
+summary: "Strict TypeScript protocol core for tracking whether citizens' assembly and participatory-budgeting proposals are acknowledged, accepted, modified, budgeted, implemented, evaluated, rejected, or allowed to become overdue."
+allocation_layers:
+  - democratic_missions
+alignment_dimensions:
+  rights_impact: "Strengthens civic standing by making public response and follow-through visible, but does not itself create enforceable rights."
+  ownership_and_control: "Open public repository under Circuitism; production deployments would need accountable public or civic stewards."
+  governance: "Models explicit lifecycle transitions, public rationale, evidence references, deadlines, and overdue states."
+  ecological_effect: "Indirect; depends on the recommendations being tracked."
+  capture_resistance: "Canonical event hashing provides tamper evidence, but false or selective entries remain possible without independent audit and replicated publication."
+  evidence_quality: "Initial test-covered protocol core with sample data; no production deployment evidence yet."
+  transferability: "The lifecycle schema is reusable across assemblies and participatory budgeting processes, but authority structures and legal records differ by jurisdiction."
+evidence:
+  - "Open repository with strict TypeScript implementation and node:test coverage."
+  - "Sample registry generation, validation, and summary commands."
+limitations:
+  - "Seed-stage protocol core rather than a production civic platform."
+  - "No graphical dashboard, multi-writer concurrency, signatures, transparency log, participant notification system, or independent audit process yet."
+  - "Implementation-rate metrics do not measure quality, equity, durability, or symbolic versus substantive adoption."
+interoperability: "JSON registry format with strict TypeScript domain model and canonical hash payloads."
+last_reviewed: "2026-11-27"
