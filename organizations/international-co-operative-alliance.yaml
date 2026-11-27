@@ -1,0 +1,25 @@
+name: "International Co-operative Alliance"
+url: "https://www.ica.coop/"
+type: "network"
+status: "active"
+legal_form: "International cooperative federation"
+governance_url: "https://www.ica.coop/en/about-us/international-co-operative-alliance"
+funding_model: "Membership federation"
+summary: "Global federation representing cooperative enterprises and maintaining shared cooperative identity, principles, advocacy, and international coordination."
+allocation_layers:
+  - commons_reciprocity
+  - bounded_markets
+alignment_dimensions:
+  rights_impact: "Supports economic institutions in which workers, consumers, producers, or users can hold formal membership rights."
+  ownership_and_control: "Represents member-owned enterprise forms, though practice varies across sectors and jurisdictions."
+  governance: "Provides international coordination and shared principles; it does not directly govern member cooperatives."
+  ecological_effect: "Cooperative ownership does not automatically produce ecological sustainability; outcomes depend on sector, scale, finance, and regulation."
+  capture_resistance: "Shared principles and federation are useful but cannot prevent managerial capture, degeneration, inequality, or political co-optation in member organizations."
+  evidence_quality: "Long institutional history and broad membership evidence; ICA itself is not a controlled evaluation of cooperative performance."
+  transferability: "Cooperative principles are highly transferable, but legal form, capitalization, culture, labor law, and governance machinery differ by jurisdiction."
+evidence:
+  - "Public cooperative principles, international federation history, and member-network documentation."
+limitations:
+  - "Cooperative branding does not guarantee democratic quality, inclusion, ecological sustainability, or protection from market capture."
+  - "The federation represents a heterogeneous movement rather than a uniform implementation model."
+last_reviewed: "2026-11-27"

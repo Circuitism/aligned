@@ -1,0 +1,25 @@
+# Copy this file to projects/<project-name>.yaml.
+# Keep descriptions factual. Do not write marketing copy.
+
+name: ""
+url: ""
+type: "" # software, protocol, platform, implementation, or research
+status: "" # seed, active, proven-in-context, stalled, archived, or watchlist
+license: ""
+maintainers: ""
+summary: ""
+allocation_layers: [] # rights_floors, commons_reciprocity, democratic_missions, bounded_markets, machine_coordination
+alignment_dimensions:
+  rights_impact: ""
+  ownership_and_control: ""
+  governance: ""
+  ecological_effect: ""
+  capture_resistance: ""
+  evidence_quality: ""
+  transferability: ""
+evidence:
+  - ""
+limitations:
+  - ""
+interoperability: ""
+last_reviewed: "YYYY-MM-DD"

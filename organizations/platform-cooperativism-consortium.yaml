@@ -1,0 +1,25 @@
+name: "Platform Cooperativism Consortium"
+url: "https://platform.coop/"
+type: "network"
+status: "active"
+legal_form: "Academic and civil-society consortium"
+governance_url: "https://platform.coop/"
+funding_model: "Mixed institutional, grant, event, and network support"
+summary: "Network and knowledge infrastructure supporting platform cooperatives, worker-owned digital platforms, research, education, and movement coordination."
+allocation_layers:
+  - commons_reciprocity
+  - bounded_markets
+alignment_dimensions:
+  rights_impact: "Indirectly strengthens labor voice and economic standing by supporting democratic alternatives to extractive platform ownership."
+  ownership_and_control: "Promotes worker and user ownership, though individual affiliated projects vary widely."
+  governance: "Acts as a network and knowledge hub rather than a sovereign governance body for member projects."
+  ecological_effect: "Indirect; depends on the sectors and enterprises supported."
+  capture_resistance: "Plural network structure reduces single-project dependence, but funding, agenda-setting, and academic gatekeeping still require scrutiny."
+  evidence_quality: "Documented network activity, convening, research, and education; causal evidence that the network itself improves enterprise outcomes is limited."
+  transferability: "Conceptual and organizational resources are highly transferable, but platform-cooperative viability depends on sector, capitalization, regulation, and governance capacity."
+evidence:
+  - "Public research, convening, education, and network documentation."
+limitations:
+  - "Network advocacy is not the same as evidence that platform cooperatives scale or outperform incumbents."
+  - "Platform cooperative outcomes depend on capitalization, technical capacity, market conditions, and member governance."
+last_reviewed: "2026-11-27"

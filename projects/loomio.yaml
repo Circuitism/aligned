@@ -1,0 +1,26 @@
+name: "Loomio"
+url: "https://www.loomio.com/"
+type: "software"
+status: "active"
+license: "GNU Affero General Public License for the open-source codebase"
+maintainers: "Loomio cooperative and contributor community"
+summary: "Collaborative decision-making software designed to help groups discuss proposals, deliberate, vote, and document decisions."
+allocation_layers:
+  - democratic_missions
+  - commons_reciprocity
+alignment_dimensions:
+  rights_impact: "Can lower coordination costs for member voice but does not by itself create enforceable civic or material rights."
+  ownership_and_control: "Cooperative organizational history and open-source code are relevant structural strengths; hosted-service users still depend on service governance."
+  governance: "Supports proposals, deliberation, polling, and decision records inside organizations."
+  ecological_effect: "Indirect; depends on what adopting groups govern and implement."
+  capture_resistance: "Transparent decision records can reduce informal power, but facilitation, membership control, proposal framing, and administrator permissions remain capture surfaces."
+  evidence_quality: "Long operational history and public source code; rigorous comparative outcome evidence is limited."
+  transferability: "Transferable across cooperatives, nonprofits, communities, and small institutions, but not sufficient for large-scale constitutional governance."
+evidence:
+  - "Public open-source repository and service documentation."
+  - "Operational use by cooperative, community, and civil-society groups."
+limitations:
+  - "Digital deliberation tools can reproduce participation inequalities and cannot substitute for enforceable authority or implementation."
+  - "Outcome evidence is mostly operational and case-based rather than systematic independent evaluation."
+interoperability: "Open-source codebase; export and integration capabilities should be evaluated for the specific deployment."
+last_reviewed: "2026-11-27"

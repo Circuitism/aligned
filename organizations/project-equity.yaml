@@ -1,0 +1,25 @@
+name: "Project Equity"
+url: "https://project-equity.org/"
+type: "implementation"
+status: "active"
+legal_form: "Nonprofit implementation-support organization"
+governance_url: "https://project-equity.org/"
+funding_model: "Philanthropic, fee-for-service, and implementation-support funding"
+summary: "Nonprofit organization supporting employee-ownership conversions through education, business-owner outreach, transaction support, and ecosystem development."
+allocation_layers:
+  - commons_reciprocity
+  - bounded_markets
+alignment_dimensions:
+  rights_impact: "Can strengthen worker wealth, voice, and employment continuity when conversions include meaningful governance and not merely financial ownership."
+  ownership_and_control: "Supports transfer of ownership to employees, though the exact distribution of control depends on ESOP, cooperative, trust, or hybrid design."
+  governance: "Implementation support can improve conversion quality, but employee ownership is not automatically democratic governance."
+  ecological_effect: "Indirect; ownership conversion does not by itself change ecological throughput or production impacts."
+  capture_resistance: "Broad employee ownership can reduce absentee extraction, but trustee control, debt, management power, and weak participation remain risks."
+  evidence_quality: "Documented conversion support and field-building activity; outcomes vary by transaction design and post-conversion governance."
+  transferability: "Conversion methods are transferable within favorable legal and financing environments but require jurisdiction-specific machinery."
+evidence:
+  - "Public conversion resources, case documentation, research, and implementation programs."
+limitations:
+  - "Employee ownership can be shallow if workers lack information rights, board power, surplus control, or protections during distress."
+  - "Debt-financed conversions can create liquidity, repurchase-obligation, or failure risks."
+last_reviewed: "2026-11-27"

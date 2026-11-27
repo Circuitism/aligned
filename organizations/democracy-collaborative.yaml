@@ -1,0 +1,26 @@
+name: "The Democracy Collaborative"
+url: "https://democracycollaborative.org/"
+type: "institution"
+status: "active"
+legal_form: "Nonprofit research and implementation-support institution"
+governance_url: "https://democracycollaborative.org/"
+funding_model: "Grants, partnerships, and nonprofit funding"
+summary: "Research and implementation organization focused on community wealth building, democratic ownership, anchor institutions, and place-based economic transformation."
+allocation_layers:
+  - commons_reciprocity
+  - democratic_missions
+  - bounded_markets
+alignment_dimensions:
+  rights_impact: "Supports local economic security and institutional accountability, though outcomes depend on municipal power, financing, and implementation quality."
+  ownership_and_control: "Promotes broadened ownership and community control rather than automatic equality through localism."
+  governance: "Works through research, advisory practice, partnerships, and institutional design rather than direct sovereign control."
+  ecological_effect: "Community wealth building can support local resilience, but ecological outcomes require explicit throughput, land, energy, and procurement standards."
+  capture_resistance: "Anchor-institution strategies can be captured by incumbent employers or local elites if worker and community governance is weak."
+  evidence_quality: "Extensive case documentation and implementation experience; causal evidence varies by model and locality."
+  transferability: "Frameworks are transferable with strong dependence on local legal forms, anchor institutions, finance, and political coalitions."
+evidence:
+  - "Public case studies, research, implementation guides, and community wealth building documentation."
+limitations:
+  - "Place-based wealth building can reproduce local exclusion or dependency if ownership and governance rights are shallow."
+  - "Case-study evidence should not be generalized automatically into causal claims."
+last_reviewed: "2026-11-27"

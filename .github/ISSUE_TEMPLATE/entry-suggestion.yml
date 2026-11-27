@@ -1,0 +1,40 @@
+name: Suggest an entry
+description: Suggest a project or organization without preparing a pull request
+title: "[Entry suggestion]: "
+labels: [entry-suggestion]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Name
+      description: Project or organization name
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: URL
+      description: Canonical public URL
+    validations:
+      required: true
+  - type: textarea
+    id: alignment
+    attributes:
+      label: Why is it aligned?
+      description: Identify the allocation layers and concrete institutional mechanism.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: Independent evaluation, operational use, governance documents, or implementation evidence.
+    validations:
+      required: true
+  - type: textarea
+    id: limitations
+    attributes:
+      label: Limitations and capture risks
+      description: What should reviewers be careful about?
+    validations:
+      required: true

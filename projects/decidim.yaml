@@ -1,0 +1,26 @@
+name: "Decidim"
+url: "https://decidim.org/"
+type: "platform"
+status: "active"
+license: "GNU Affero General Public License"
+maintainers: "Decidim community and associated institutional stewards"
+summary: "Open-source participatory-democracy platform used by public institutions to host proposals, participatory budgeting, consultations, assemblies, and accountability processes."
+allocation_layers:
+  - democratic_missions
+  - commons_reciprocity
+alignment_dimensions:
+  rights_impact: "Can broaden civic access to agenda-setting when institutions provide inclusive outreach and implementation pathways."
+  ownership_and_control: "Open-source software reduces dependence on a single proprietary vendor, though hosting and implementation control remain institutional questions."
+  governance: "Supports transparent process design, but real authority depends on the commissioning institution rather than the software alone."
+  ecological_effect: "Primarily institutional infrastructure; direct ecological effects depend on the decisions it helps make."
+  capture_resistance: "Open code and modular deployment help, but administrators can still curate visibility, weaken participation, or ignore outcomes."
+  evidence_quality: "Operational use by multiple public institutions; independent impact evidence varies by implementation."
+  transferability: "Highly transferable as software, but democratic outcomes depend on recruitment, facilitation, authority, response duties, and follow-through."
+evidence:
+  - "Public platform documentation and active deployments."
+  - "Use by Barcelona and other public institutions for participatory processes."
+limitations:
+  - "Software does not guarantee representativeness, inclusion, implementation, or protection from administrative cherry-picking."
+  - "Participation quality depends on process design and institutional commitment, not merely platform features."
+interoperability: "Open-source platform with modular architecture and public APIs."
+last_reviewed: "2026-11-27"

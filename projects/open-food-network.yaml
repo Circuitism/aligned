@@ -1,0 +1,27 @@
+name: "Open Food Network"
+url: "https://openfoodnetwork.org/"
+type: "platform"
+status: "active"
+license: "Open-source software licensing is used for the platform codebase"
+maintainers: "Open Food Network network and affiliated local organizations"
+summary: "Open-source food distribution and logistics platform supporting local food enterprises, producers, hubs, and community-scale supply coordination."
+allocation_layers:
+  - commons_reciprocity
+  - bounded_markets
+  - machine_coordination
+alignment_dimensions:
+  rights_impact: "Can improve access to local food infrastructure, but food access outcomes depend on pricing, subsidy, distribution, and local rights floors."
+  ownership_and_control: "Networked open infrastructure reduces proprietary platform dependence, though control varies across regional instances."
+  governance: "Federated organizational structure creates potential for stakeholder voice, but governance quality differs by local operator."
+  ecological_effect: "Local and shorter supply chains are not automatically lower-impact; effects depend on production methods, transport, energy, waste, and land use."
+  capture_resistance: "Open code and federation reduce vendor lock-in, but platform administrators and well-capitalized food enterprises can still dominate local markets."
+  evidence_quality: "Operational use is documented; independent evidence on net ecological, distributive, and farmer-income effects is more limited."
+  transferability: "Reusable platform model with strong dependence on local logistics, trust, regulation, and producer capacity."
+evidence:
+  - "Operational platform and public documentation."
+  - "Use by local food networks in multiple countries."
+limitations:
+  - "Local-food coordination is not inherently regenerative or equitable; outcomes require measurement and institutional design."
+  - "Logistics complexity and thin demand can make operations financially fragile."
+interoperability: "Open-source platform with federation-oriented network architecture."
+last_reviewed: "2026-11-27"
