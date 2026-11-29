@@ -1,0 +1,26 @@
+name: "Rights Floor Atlas"
+url: "https://github.com/Circuitism/rights-floor-atlas"
+type: "software"
+status: "seed"
+license: "CC0-1.0"
+maintainers: "Circuitism"
+summary: "Go reference implementation for mapping legal entitlement, practical access, administrative burden, waiting time, cost barriers, coverage gaps, and evidence across essential rights-floor domains."
+allocation_layers:
+  - rights_floors
+alignment_dimensions:
+  rights_impact: "Directly concerns access to housing, healthcare, care, food, transport, education, legal aid, energy, water, and communications."
+  ownership_and_control: "Open public repository under Circuitism; production atlases should be governed by accountable public, civic, or community stewards."
+  governance: "Makes evidence, population scope, assessment dates, and correction needs explicit rather than presenting rights access as a single opaque score."
+  ecological_effect: "Indirect; energy, water, transport, housing, and food access interact with ecological constraint systems."
+  capture_resistance: "Non-compensable domain separation reduces score gaming, but evidence selection can still be captured without independent review and correction processes."
+  evidence_quality: "Seed implementation includes schema validation, evidence-required records, test coverage, sample data, static rendering, and a read-only server."
+  transferability: "The schema is jurisdiction-agnostic, but domain definitions, legal categories, and evidence standards require local adaptation."
+evidence:
+  - "Go implementation with validation, summary, rendering, CLI, and read-only server."
+  - "Sample atlas covering multiple jurisdictions and ten rights-floor domains."
+limitations:
+  - "Seed-stage atlas rather than a production service-navigation platform."
+  - "No community correction workflow, versioned assessment history, multilingual interface, authoritative integrations, or offline service packaging yet."
+  - "Access statuses are evidence-based assessments, not precise measurements of lived outcomes."
+interoperability: "Strict JSON registry format with machine-readable domains, statuses, entitlement strength, administrative burden, and evidence references."
+last_reviewed: "2026-11-28"
