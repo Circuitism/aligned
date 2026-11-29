@@ -16,7 +16,7 @@ alignment_dimensions:
   evidence_quality: "Seed implementation includes schema validation, evidence-required records, test coverage, sample data, static rendering, local operations, and a public dashboard server."
   transferability: "The schema is jurisdiction-agnostic, but domain definitions, legal categories, and evidence standards require local adaptation."
 evidence:
-  - "Go implementation with validation, summary, rendering, append-only reassessment history, record append/template/import CLI workflows, rendered reassessment comparisons, evidence-backed public challenge records with versioned review and resolution history, schema-versioned registries, embedded JSON Schema, jurisdiction-domain CSV export, static publishing, loopback-local operations console, and public dashboard server."
+  - "Go implementation with validation, summary, rendering, append-only reassessment history, record append/template/import CLI workflows, rendered reassessment comparisons, evidence-backed public challenge records with versioned review and resolution history, schema-versioned registries, embedded JSON Schema, schema migration, jurisdiction-domain CSV export, static publishing, loopback-local operations console, and public dashboard server."
   - "Sample registry covering multiple jurisdictions and ten civic-floor domains."
 limitations:
   - "Seed-stage registry implementation rather than a production service-navigation platform."
