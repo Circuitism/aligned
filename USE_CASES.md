@@ -62,7 +62,7 @@ Each state transition should require an accountable actor, timestamp, public rat
 
 ---
 
-### 2. `rights-floor-atlas`
+### 2. `civic-floor`
 
 **Type:** data atlas, policy registry, and service-navigation application  
 **Allocation layer:** rights floors  
@@ -82,7 +82,7 @@ Map what people are actually entitled to in a jurisdiction:
 - communications and digital access;
 - energy and water.
 
-The atlas should distinguish legal entitlement, practical availability, waiting time, administrative burden, exclusion rules, and unmet need.
+Civic Floor should distinguish legal entitlement, practical availability, waiting time, administrative burden, exclusion rules, and unmet need.
 
 **MVP:**
 
@@ -346,7 +346,7 @@ Implement the manuscript's measurement distinction among:
 ### Phase 1: bounded civic infrastructure
 
 1. `assembly-implementation-tracker`
-2. `rights-floor-atlas`
+2. `civic-floor`
 3. `anti-capture-audit`
 
 These are concrete, useful, low-token-risk, and directly connected to evidence already incorporated into the manuscript.
